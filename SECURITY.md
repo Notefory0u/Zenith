@@ -9,10 +9,10 @@
 Откройте PowerShell в папке с установщиком и выполните команду.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\ZenithSetup-0.0.69.exe' | Format-List Hash
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\ZenithSetup-0.0.70.exe' | Format-List Hash
 ```
 
-Сравните все 64 символа с [SHA256SUMS.txt](https://github.com/Notefory0u/Zenith/releases/download/v0.0.69/SHA256SUMS.txt) и с суммой на сайте. Регистр букв не важен. Если сумма отличается, не запускайте файл. Скачайте его заново со [страницы выпуска](https://github.com/Notefory0u/Zenith/releases/tag/v0.0.69).
+Сравните все 64 символа с [SHA256SUMS.txt](https://github.com/Notefory0u/Zenith/releases/download/v0.0.70/SHA256SUMS.txt) и с суммой на сайте. Регистр букв не важен. Если сумма отличается, не запускайте файл. Скачайте его заново со [страницы выпуска](https://github.com/Notefory0u/Zenith/releases/tag/v0.0.70).
 
 ## Что именно проверяется
 

@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Notefory0u/Zenith/releases/download/v0.0.69/ZenithSetup-0.0.69.exe"><img src="media/download.png" alt="Скачать Zenith для Windows" width="306"></a>
+  <a href="https://github.com/Notefory0u/Zenith/releases/download/v0.0.70/ZenithSetup-0.0.70.exe"><img src="media/download.png" alt="Скачать Zenith для Windows" width="306"></a>
   <br>
-  <strong>0.0.69</strong> · Сетевой установщик · 2,3 МБ
+  <strong>0.0.70</strong> · Сетевой установщик · 2,3 МБ
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 ## Установка
 
-1. [Скачайте ZenithSetup-0.0.69.exe](https://github.com/Notefory0u/Zenith/releases/download/v0.0.69/ZenithSetup-0.0.69.exe). Для установки понадобится интернет.
+1. [Скачайте ZenithSetup-0.0.70.exe](https://github.com/Notefory0u/Zenith/releases/download/v0.0.70/ZenithSetup-0.0.70.exe). Для установки понадобится интернет.
 2. [Сверьте файл на сайте Zenith](https://notefory0u.github.io/security/#verify). Проверка проходит в браузере на вашем устройстве.
 3. Откройте установщик, выберите папку и укажите, нужен ли ярлык. Установщик загрузит основной пакет и проверит его перед запуском.
 
